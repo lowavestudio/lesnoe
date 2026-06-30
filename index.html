@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лесное Поместье | База отдыха на Урале</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">Лесное Поместье</a>
+        <nav class="nav-links">
+          <a href="/about/">О базе</a>
+          <a href="/rooms/">Номера</a>
+          <a href="/food/">Питание</a>
+          <a href="/health/">СПА</a>
+          <a href="/social-events/">Мероприятия</a>
+          <a href="/contacts/">Контакты</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="tel:+73512163091" class="phone-link">+7 (351) 216-30-91</a>
+          <a href="/booking/" class="btn btn-primary btn-booking">Забронировать</a>
+          <button class="mobile-menu-btn" aria-label="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-bg-container">
+          <div class="hero-bg" style="background-image: url('/hero_background.png');"></div>
+          <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+          <span class="subtitle slide-up">Отдых на природе</span>
+          <h1 class="title slide-up-delay">База отдыха<br>Лесное Поместье</h1>
+          <p class="description slide-up-delay-2">Полноценный отдых за городом от привычной суеты в экологически чистой среде Челябинской области.</p>
+          <div class="hero-buttons slide-up-delay-3">
+            <button class="btn btn-primary btn-large">Найти номер</button>
+            <button class="btn btn-outline btn-large">Смотреть видео</button>
+          </div>
+        </div>
+        
+        <!-- Booking Widget Mockup -->
+        <div class="booking-widget slide-up-delay-4">
+          <div class="widget-container">
+            <div class="widget-field">
+              <label>Заезд</label>
+              <input type="date" id="widget-checkin" value="2026-07-01">
+            </div>
+            <div class="widget-field">
+              <label>Выезд</label>
+              <input type="date" id="widget-checkout" value="2026-07-07">
+            </div>
+            <div class="widget-field">
+              <label>Гости</label>
+              <select id="widget-guests">
+                <option value="2">2 взрослых, 0 детей</option>
+                <option value="3">2 взрослых, 1 ребенок</option>
+                <option value="1">1 взрослый</option>
+              </select>
+            </div>
+            <button class="btn btn-primary widget-btn" id="widget-search-btn">Проверить цены</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about-section">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-text fade-in-scroll">
+              <span class="section-tag">О нас</span>
+              <h2 class="section-title">Современному жителю мегаполиса</h2>
+              <p>Мы предоставляем уникальный шанс на полноценный отдых за городом. Экологически чистая окружающая среда, где воздух наполнен целебной свежестью, а из окон видны хвойные просторы и чистое озеро.</p>
+              <ul class="features-list">
+                <li>Удобный подъезд и охраняемая стоянка</li>
+                <li>Активный отдых: водные лыжи, велосипеды, лодки</li>
+                <li>Культурно-массовые программы</li>
+                <li>Широкий спектр услуг от квалифицированных специалистов</li>
+              </ul>
+            </div>
+            <div class="about-image fade-in-scroll">
+              <div class="image-wrapper">
+                <img src="/hero_background.png" alt="Природа базы">
+                <div class="experience-badge">
+                  <span class="number">15+</span>
+                  <span class="text">лет<br>опыта</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Rooms Section -->
+      <section id="rooms" class="section rooms-section">
+        <div class="container">
+          <div class="section-header text-center fade-in-scroll">
+            <span class="section-tag">Проживание</span>
+            <h2 class="section-title">Номерной фонд</h2>
+            <p class="section-subtitle">Комфортабельные номера и уютные коттеджи для любого формата отдыха</p>
+          </div>
+          
+          <div class="rooms-grid fade-in-scroll">
+            <!-- Room Card 1 -->
+            <div class="room-card">
+              <div class="room-img">
+                <img src="/room_interior.png" alt="Стандартный номер">
+                <div class="room-badge">Хит продаж</div>
+              </div>
+              <div class="room-info">
+                <h3>Стандартный номер</h3>
+                <p>Уютный номер со всеми удобствами для комфортного проживания вдвоем.</p>
+                <div class="room-amenities">
+                  <span>Wi-Fi</span>
+                  <span>ТВ</span>
+                  <span>Душ</span>
+                  <span>Мини-бар</span>
+                </div>
+                <div class="room-footer">
+                  <div class="price">от <span>3 500 ₽</span> / ночь</div>
+                  <button class="btn btn-outline btn-sm">Подробнее</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Room Card 2 -->
+            <div class="room-card">
+              <div class="room-img">
+                <img src="/room_interior.png" alt="Семейный люкс">
+              </div>
+              <div class="room-info">
+                <h3>Семейный Люкс</h3>
+                <p>Просторный двухкомнатный номер, идеально подходящий для отдыха с детьми.</p>
+                <div class="room-amenities">
+                  <span>Wi-Fi</span>
+                  <span>ТВ</span>
+                  <span>Ванна</span>
+                  <span>Сейф</span>
+                </div>
+                <div class="room-footer">
+                  <div class="price">от <span>5 800 ₽</span> / ночь</div>
+                  <button class="btn btn-outline btn-sm">Подробнее</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Room Card 3 -->
+            <div class="room-card">
+              <div class="room-img">
+                <img src="/room_interior.png" alt="Коттедж">
+              </div>
+              <div class="room-info">
+                <h3>Коттедж "Лесной"</h3>
+                <p>Отдельный деревянный дом с собственной террасой и мангальной зоной.</p>
+                <div class="room-amenities">
+                  <span>Кухня</span>
+                  <span>Камин</span>
+                  <span>Мангал</span>
+                  <span>Парковка</span>
+                </div>
+                <div class="room-footer">
+                  <div class="price">от <span>12 000 ₽</span> / ночь</div>
+                  <button class="btn btn-outline btn-sm">Подробнее</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-4 fade-in-scroll">
+            <a href="#" class="btn btn-primary">Посмотреть все номера</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section id="services" class="section services-section dark-section">
+        <div class="container">
+          <div class="section-header text-center fade-in-scroll">
+            <span class="section-tag light">Услуги</span>
+            <h2 class="section-title">Развлечения и СПА</h2>
+            <p class="section-subtitle">Всё для вашего идеального отдыха круглый год</p>
+          </div>
+
+          <div class="services-grid">
+            <a href="#" class="service-card fade-in-scroll">
+              <img src="/spa_pool.png" alt="СПА комплекс">
+              <div class="service-content">
+                <h3>СПА комплекс</h3>
+                <p>Бассейны, финские сауны, массаж и релакс.</p>
+                <span class="service-link">Подробнее &rarr;</span>
+              </div>
+            </a>
+            <a href="#" class="service-card fade-in-scroll">
+              <img src="/hero_background.png" alt="Активный отдых">
+              <div class="service-content">
+                <h3>Активный отдых</h3>
+                <p>Водные лыжи, велосипеды, каток и тюбинг зимой.</p>
+                <span class="service-link">Подробнее &rarr;</span>
+              </div>
+            </a>
+            <a href="#" class="service-card fade-in-scroll">
+              <img src="/room_interior.png" alt="Питание">
+              <div class="service-content">
+                <h3>Ресторан и бар</h3>
+                <p>Ресторан «Камин» и уютная кофейня «Мансарда».</p>
+                <span class="service-link">Подробнее &rarr;</span>
+              </div>
+            </a>
+            <a href="#" class="service-card fade-in-scroll">
+              <img src="/hero_background.png" alt="Семейный отдых">
+              <div class="service-content">
+                <h3>Семейный отдых</h3>
+                <p>Детская комната и анимационные программы.</p>
+                <span class="service-link">Подробнее &rarr;</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Events & News Section -->
+      <section id="events" class="section events-section">
+        <div class="container">
+          <div class="events-container">
+            <div class="events-info fade-in-scroll">
+              <span class="section-tag">Мероприятия</span>
+              <h2 class="section-title">Идеальное место для событий</h2>
+              <p>От свадеб и юбилеев до крупных корпоративных конференций.</p>
+              <ul class="event-types">
+                <li>
+                  <strong>Торжества:</strong> Банкет-холл на 40 и 150 человек, живописные места для фотосессий.
+                </li>
+                <li>
+                  <strong>Бизнес:</strong> 7 площадок для конференций, большой зал на 200 персон с оборудованием.
+                </li>
+              </ul>
+              <button class="btn btn-primary mt-2">Организовать мероприятие</button>
+            </div>
+            
+            <div class="news-widget fade-in-scroll">
+              <h3>Последние новости</h3>
+              <div class="news-list">
+                <a href="#" class="news-item">
+                  <div class="news-date">15 Июня</div>
+                  <div class="news-title">Новая площадка для футбола или тенниса</div>
+                </a>
+                <a href="#" class="news-item">
+                  <div class="news-date">02 Июня</div>
+                  <div class="news-title">Мы обновили пляж к новому сезону</div>
+                </a>
+                <a href="#" class="news-item">
+                  <div class="news-date">28 Мая</div>
+                  <div class="news-title">Тур "Аква будни" - проживание с бассейном</div>
+                </a>
+              </div>
+              <a href="#" class="view-all-news">Все новости &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contacts" class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col brand-col">
+            <a href="/" class="logo footer-logo">Лесное Поместье</a>
+            <p>Ваш идеальный отдых на Урале. Приезжайте за здоровьем, впечатлениями и спокойствием.</p>
+            <div class="social-links">
+              <a href="#" aria-label="VK">VK</a>
+              <a href="#" aria-label="Telegram">TG</a>
+              <a href="#" aria-label="WhatsApp">WA</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Разделы</h4>
+            <ul>
+              <li><a href="/about/">О базе</a></li>
+              <li><a href="/rooms/">Номерной фонд</a></li>
+              <li><a href="/food/">Питание</a></li>
+              <li><a href="/prices/">Цены</a></li>
+              <li><a href="/deals/">Акции</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Мероприятия</h4>
+            <ul>
+              <li><a href="/social-events/">Торжественные мероприятия</a></li>
+              <li><a href="/conf-and-sem/">Конференции и семинары</a></li>
+              <li><a href="/semeyniy-otdih/">Семейный отдых</a></li>
+              <li><a href="/gallery/">Фотогалерея</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Контакты</h4>
+            <ul class="contact-list">
+              <li>📍 Челябинская область</li>
+              <li>📞 +7 (351) 216-30-91</li>
+              <li>📞 +7 (343) 204-80-99</li>
+              <li>✉️ info@vlesu74.ru</li>
+            </ul>
+            <a href="/map/" class="btn btn-outline btn-sm mt-2" style="color: white; border-color: white;">Как добраться</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2026 База отдыха «Лесное Поместье». Все права защищены.</p>
+          <div class="footer-legal">
+            <a href="#">Положение о защите данных</a>
+            <a href="#">Договор для физ. лиц</a>
+            <a href="#">Договор для юр. лиц</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-menu-drawer" id="mobileMenuDrawer">
+      <div class="drawer-overlay" id="drawerOverlay"></div>
+      <div class="drawer-content">
+        <div class="drawer-header">
+          <a href="#" class="logo drawer-logo">Лесное Поместье</a>
+          <button class="drawer-close-btn" id="drawerCloseBtn" aria-label="Закрыть меню">&times;</button>
+        </div>
+        <nav class="drawer-nav">
+          <a href="/about/">О базе</a>
+          <a href="/rooms/">Номера</a>
+          <a href="/food/">Питание</a>
+          <a href="/health/">СПА</a>
+          <a href="/social-events/">Мероприятия</a>
+          <a href="/contacts/">Контакты</a>
+        </nav>
+        <div class="drawer-footer">
+          <a href="tel:+73512163091" class="phone-link" style="color: var(--color-text); font-weight: 600;">+7 (351) 216-30-91</a>
+          <a href="/booking/" class="btn btn-primary btn-booking mt-2" style="width: 100%; text-align: center; display: block;">Забронировать</a>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

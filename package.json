@@ -1,0 +1,17 @@
+{
+  "name": "vlesu74",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node post_build.cjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.1.0"
+  },
+  "dependencies": {
+    "jsdom": "^29.1.1"
+  }
+}
